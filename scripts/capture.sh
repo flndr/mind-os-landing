@@ -7,8 +7,9 @@
 #   KEEP=1 sh scripts/capture.sh          # keep the work folder (the PNGs) afterwards
 #   sh scripts/capture.sh --convert <work folder>   # only the WebP step, from kept PNGs
 #
-# It uses the Mind OS repository's own tools, by path (MINDOS, default
-# ../mind-os next to this repository): a development set with the sample
+# It needs the app's own repository, which is private: its folder in MINDOS,
+# or ../mind-os next to this repository. It uses that repository's tools, by
+# path: a development set with the sample
 # data (app/dev/dev-set.sh, --seed), a throwaway local gateway so the
 # sidebar can say "synced just now" (server/tests/serve-local.sh, podman),
 # and headless Chromium (app/dev/browse.mjs, with --dpr 2). Everything runs
@@ -22,7 +23,13 @@
 set -eu
 here="$(cd "$(dirname "$0")" && pwd)"
 site="$(cd "$here/.." && pwd)"
-MINDOS="${MINDOS:-$(cd "$site/../mind-os" 2>/dev/null && pwd || echo /home/tom/git/mind-os)}"
+MINDOS="${MINDOS:-$site/../mind-os}"
+if [ ! -x "$MINDOS/app/dev/dev-set.sh" ]; then
+  echo "The app's repository was not found at $MINDOS." >&2
+  echo "It is private: the screenshots can only be taken where it is checked out (set MINDOS to its folder)." >&2
+  exit 2
+fi
+MINDOS="$(cd "$MINDOS" && pwd)"
 ENGINE_PORT="${ENGINE_PORT:-7491}"
 UI_PORT="${UI_PORT:-5691}"
 GATEWAY_PORT="${GATEWAY_PORT:-7498}"
@@ -95,13 +102,15 @@ sh "$MINDOS/server/tests/serve-local.sh" start "$work/upload" "$GATEWAY_PORT"
   --clock 2026-12-15T09:40:00Z --utc-offset 60 --passphrase "sample vault passphrase" > /dev/null
 url="$("$MINDOS/app/dev/dev-set.sh" url "$work/set")"
 
+# The browser's clock in the set's offset (UTC+1; "Etc/GMT-1" is that fixed offset), so the
+# pictures show the same times as the app's own sample day.
 browse() { # browse <run> <scheme> <width> <height> [browse.mjs options…]
   run="$1"; scheme="$2"; w="$3"; h="$4"; shift 4
   mkdir -p "$work/png/$scheme"
   echo "  $run ($scheme, ${w}x$h)"
   if ! timeout 300 node "$MINDOS/app/dev/browse.mjs" --url "$url" --script "$here/shots.mjs" \
       --run "$run" --scheme "$scheme" --out "$work/png/$scheme" --work "$work" \
-      --gateway "http://127.0.0.1:$GATEWAY_PORT" --width "$w" --height "$h" --tz Europe/Berlin "$@" > "$work/browse.log" 2>&1; then
+      --gateway "http://127.0.0.1:$GATEWAY_PORT" --width "$w" --height "$h" --tz Etc/GMT-1 "$@" > "$work/browse.log" 2>&1; then
     grep -v '^screenshot\|^\[console\.\(debug\|info\)\]' "$work/browse.log" | tail -20
     echo "the run $run ($scheme) failed"; exit 1
   fi

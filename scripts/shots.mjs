@@ -12,6 +12,8 @@
 // space, so nothing in it is cut by the picture's edge.
 import { readFileSync, writeFileSync, existsSync } from "node:fs"
 
+// Test values only: the passphrase of the throwaway sample vault, and the default setup secret of the
+// throwaway local test gateway the capture starts (both exist only for the length of a capture).
 const PASSPHRASE = "sample vault passphrase"
 // The opened plan's picture ends with "Earlier plans": the day's finished work below it was all seeded in the same minute.
 const LAST_OF_PLAN = "[...document.querySelectorAll('main button, main a')].filter((b) => b.getClientRects().length).find((b) => /Earlier plans/.test(b.textContent)) || [...document.querySelectorAll('main button, main a')].filter((b) => b.getClientRects().length).pop()"

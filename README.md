@@ -1,57 +1,55 @@
-# Mind OS: the landing page
+# Mind OS
 
-A single static page that shows what Mind OS is: a calm, private notebook and task list for one person. It walks through the app section by section, using real screenshots of the app with its sample data. Each section stands in one of the app's five colour schemes (Lake, Fjord, Dusk, Dune, Night), on that scheme's landscape or on paper. A switcher near the end puts the whole page into one scheme.
+[![Deploy to GitHub Pages](https://github.com/flndr/mind-os-landing/actions/workflows/pages.yml/badge.svg)](https://github.com/flndr/mind-os-landing/actions/workflows/pages.yml)
 
-No framework and no build step: `index.html`, `styles.css`, `site.js` and `assets/`. Every link is relative, and the page requests nothing from another host. The fonts are self-hosted, and there are no analytics and no service worker.
+![Mind OS: Begin one thing. The Today window of the app on a soft landscape of a lake at dusk.](assets/social.jpg)
 
-## Look at it
+Mind OS is a calm, private notebook and task list for one person. It shows you one task to start and keeps the rest out of sight. Everything you write is sealed on your own devices.
 
-    python3 -m http.server 7495
-    # then open http://127.0.0.1:7495/
+**The page: https://flndr.github.io/mind-os-landing/**
 
-Any static web server works, at any path. Without JavaScript the page is complete: every section in its own scheme, and the task list as a list. Only the scheme switcher and the List | Matrix switch need `site.js`, and they stay hidden without it.
+This repository is that landing page. It walks through the app section by section, using real screenshots. Each section stands in one of the app's five colour schemes, and a switcher near the end puts the whole page into one scheme.
 
-## Files
+## Status
+
+Mind OS is a personal project and is not publicly released. There is no download.
+
+## What is here
 
 | Path | What it is |
 |---|---|
-| `index.html` | The page: the copy, the sections, and every picture with its width and height |
-| `styles.css` | The look. The five schemes' colours as variables at the top, copied from the Mind OS repository's `design/tokens.json` |
-| `site.js` | The scheme switcher (it changes each section's class and the scheme in every picture's path) and List \| Matrix |
-| `assets/shots/<scheme>/<view>-2x.webp` | Desktop screenshots, twice the size the page shows them at (`today-1x.webp` for screens of ratio 1) |
-| `assets/shots/<scheme>/<view>-phone.webp` | Phone screenshots or details at phone width (390 wide, 780 pixels). On a narrow page, every picture shows these |
-| `assets/land/` | The app's own landscape pictures (wide and tall, reduced to 2400 and 860 pixels wide; the small ones for the switcher) and a corner of its grain tile |
-| `assets/fonts/` | Inter and Playfair Display, Latin, variable weight, with their licences (SIL Open Font License 1.1) |
-| `scripts/capture.sh`, `scripts/shots.mjs` | Take every screenshot again from the real app |
-| `scripts/sizes.mjs` | Writes each picture's real size into `index.html` |
+| `index.html` | The page: its words, its sections and every picture with its size |
+| `styles.css` | The look, with the five colour schemes as CSS variables |
+| `site.js` | The scheme switcher and the List / Matrix switch; without it the page is complete, and the two controls stay hidden |
+| `assets/shots/` | Screenshots of the app, per scheme: desktop at twice their size on the page, and phone screens for narrow windows |
+| `assets/land/` | The app's landscape pictures and its grain tile |
+| `assets/fonts/` | Inter and Playfair Display, self-hosted, with their licences |
+| `assets/social.jpg` | The picture for links shared elsewhere |
+| `scripts/` | How the screenshots are taken (below) |
+| `.github/workflows/pages.yml` | The deployment |
+| `LICENSE`, `LICENSE-CONTENT.md` | The licences (below) |
 
-## Refresh the screenshots
+It is plain HTML, one stylesheet and one small script. There is no framework and no build step, no trackers and no requests to other hosts. Every link is relative, so the page works at any path.
 
-When the app changes:
+## Look at it locally
 
-    sh scripts/capture.sh
+    python3 -m http.server 8000
+    # then open http://127.0.0.1:8000/
 
-This takes about 12 to 13 minutes (747 seconds on 2026-12-21) and needs a Mind OS checkout next to this folder (or `MINDOS=/path/to/mind-os`), with what its development tools need: Rust, Node, the interface's `node_modules`, podman with the gateway's images, Chromium and ImageMagick with WebP. The script:
+Any static web server will do.
 
-1. starts a throwaway local gateway (`server/tests/serve-local.sh`) and a fresh development set with the sample data and a fixed clock (`app/dev/dev-set.sh --seed`, Tuesday 15 December);
-2. sets the context to Work and enrols the set at the gateway, so the sidebar says "synced just now";
-3. for each scheme, takes each picture in headless Chromium at device pixel ratio 2 (`app/dev/browse.mjs --dpr 2`), as a whole window or as a detail whose edges lie in empty space (`scripts/shots.mjs` says how, picture by picture). The two pictures that change the vault come last: working on a task, and a review answer that is then undone;
-4. converts the pictures to WebP, copies the landscapes, writes the sizes into `index.html` (`scripts/sizes.mjs`), and stops everything it started.
+## How the screenshots are made
 
-To keep the PNGs, use `KEEP=1 WORK=/some/folder sh scripts/capture.sh`. To redo only the WebP step from kept PNGs, use `sh scripts/capture.sh --convert /some/folder`. Ports used: 7491, 5691 and 7498 (`ENGINE_PORT`, `UI_PORT`, `GATEWAY_PORT`).
+`scripts/capture.sh` takes every picture again from the running app: a fresh development copy filled with the app's invented sample data, on a fixed Tuesday in December, in each of the five schemes. It needs the app's own repository, which is private, along with its development tools, so others cannot run it. The people and tasks in the pictures are sample content.
 
-The people and tasks in the pictures are the app's invented sample data.
+`scripts/sizes.mjs` writes each picture's width and height into `index.html`. Run it after replacing a picture.
 
-## Deliberately absent
+## Deployment
 
-- **A download link or any call to get the app.** Mind OS is a personal project and is not publicly released; the page says so in one line at the end. Whether it ever is released is the owner's decision.
-- **Claims beyond the app's documents.** The copy was checked against the Mind OS repository: `docs/STYLE-GUIDE.md`, `docs/RULES.md`, `docs/ARCHITECTURE.md`, `docs/ENCRYPTION.md` and the Help page's texts. Appointments and AI features are not mentioned, because they are not built.
+Every push to `main` runs `.github/workflows/pages.yml`, which can also be started by hand. The workflow copies only the site (`index.html`, `styles.css`, `site.js`, `assets/`) into a folder and deploys it to GitHub Pages with GitHub's own Pages actions.
 
-## Where the design came from
+## Licence
 
-The page is direction A, "On the landscape", of the two previews in the Mind OS repository (`docs/design/mockups/landing/`, `LANDING-A.md`). The owner chose it on 2026-12-21. It differs from the preview in four ways:
-
-- the app's screens are real screenshots instead of live HTML (the HTML views did not scale on phones, and some were cut off);
-- on a narrow page, every picture is a phone screen or a detail taken at phone width;
-- there is no download placeholder;
-- the privacy section adds what the app cannot protect against, from direction B.
+- **Text and pictures** (the page's words, the screenshots, the landscape pictures and the social image): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Mind OS landing page by Tom Flander". See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Code** (the markup, `styles.css`, `site.js`, `scripts/`, the workflow): [MIT](LICENSE).
+- **Not covered**: the name "Mind OS" and its logo, which may be shown when referring to the project but not used as one's own; and the fonts, which keep the SIL Open Font License (files in `assets/fonts/`). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).

@@ -1,9 +1,8 @@
 /*
  * Mind OS, the landing page. One stylesheet, no build step.
  *
- * The look is the app's (mind-os: docs/STYLE-GUIDE.md, design/tokens.json):
- * Playfair Display for headings, Inter for everything else, the five colour
- * schemes with their landscapes. Every section names its scheme with a class
+ * The look is the app's own: Playfair Display for headings, Inter for
+ * everything else, the five colour schemes with their landscapes. Every section names its scheme with a class
  * (.s-lake … .s-night); the variables below give each scheme its colours, so
  * a section, and every picture in it, follows its class. site.js changes the
  * classes when a visitor chooses one scheme for the whole page.
@@ -24,7 +23,7 @@
   src: url("assets/fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
 }
 
-/* ------------------------------------------------------------ the schemes (values from mind-os design/tokens.json) */
+/* ------------------------------------------------------------ the schemes (values from the app's design tokens) */
 .s-lake{--page:#FCFDFC;--ground:#E6EEE7;--selected:#E2EDD9;--ink:#17221E;--ink-soft:#33413B;--ink-muted:#5F6E67;--ink-dim:#87958E;--ink-faint:#B3BFB8;--hairline:#D9E1DB;--rowline:#E7ECE8;--hairline-ground:#D0DCD3;--control:#C3CEC6;--kbd:#D9E1DB;--action:#164735;--action-hover:#0E3326;--action-ink:#FCFDFC;--ivory:#FFF7E9;--ivory-pill:#F8EFE1;--pill-ink:#1B2A25;--glow:#F6BC98;--lake:#22332E;--shade:#0A1613;--vignette:#0A1613;--shadow-paper:#17221E;--shadow-land:#0A1613;--r-ivory:255,247,233;--r-shade:10,22,19;--r-lake:34,51,46;--r-vignette:10,22,19;--r-shadow-paper:23,34,30;--r-shadow-land:10,22,19;--r-ink:23,34,30;--r-page:252,253,252;--area-sage:#8DAA7E;--area-sky:#7AA2C4;--area-lavender:#9B8CC4;--area-rose:#CF8CA0;--area-apricot:#DDA062;--area-butter:#C9B04E;--area-mint:#6FB3A4;--area-stone:#9A8E7E;--scrim:1;--vignette-strength:0.3}
 .s-fjord{--page:#FBFCFD;--ground:#E2E9EF;--selected:#DCE7F1;--ink:#141F2A;--ink-soft:#303C48;--ink-muted:#5B6876;--ink-dim:#8592A0;--ink-faint:#B0BBC6;--hairline:#D5DEE7;--rowline:#E5EBF1;--hairline-ground:#C9D5E0;--control:#C7D2DD;--kbd:#D5DEE7;--action:#1D4767;--action-hover:#143551;--action-ink:#FFFFFF;--ivory:#F5F8F9;--ivory-pill:#EEF2F4;--pill-ink:#15222E;--glow:#F7BE9C;--lake:#1F2D39;--shade:#09131C;--vignette:#060C14;--shadow-paper:#0A1A2A;--shadow-land:#050C14;--r-ivory:245,248,249;--r-shade:9,19,28;--r-lake:31,45,57;--r-vignette:6,12,20;--r-shadow-paper:10,26,42;--r-shadow-land:5,12,20;--r-ink:20,31,42;--r-page:251,252,253;--area-sage:#8DAA7E;--area-sky:#7AA2C4;--area-lavender:#9B8CC4;--area-rose:#CF8CA0;--area-apricot:#DDA062;--area-butter:#C9B04E;--area-mint:#6FB3A4;--area-stone:#9A8E7E;--scrim:1.18;--vignette-strength:0.3}
 .s-dusk{--page:#FDFCFC;--ground:#EAE4EA;--selected:#ECE3EB;--ink:#231922;--ink-soft:#3F333F;--ink-muted:#6C5E6A;--ink-dim:#968894;--ink-faint:#C0B4BE;--hairline:#E3DBE1;--rowline:#EFE9EE;--hairline-ground:#D9CED7;--control:#D4C9D2;--kbd:#E3DBE1;--action:#4D2549;--action-hover:#3B1B38;--action-ink:#FFFFFF;--ivory:#FFF5F0;--ivory-pill:#F8ECE8;--pill-ink:#2A1B28;--glow:#FFCB8E;--lake:#2B2233;--shade:#150C17;--vignette:#120A14;--shadow-paper:#1E0C1C;--shadow-land:#0E060E;--r-ivory:255,245,240;--r-shade:21,12,23;--r-lake:43,34,51;--r-vignette:18,10,20;--r-shadow-paper:30,12,28;--r-shadow-land:14,6,14;--r-ink:35,25,34;--r-page:253,252,252;--area-sage:#8DAA7E;--area-sky:#7AA2C4;--area-lavender:#9B8CC4;--area-rose:#CF8CA0;--area-apricot:#DDA062;--area-butter:#C9B04E;--area-mint:#6FB3A4;--area-stone:#9A8E7E;--scrim:1.1;--vignette-strength:0.3}
@@ -244,7 +243,9 @@ html:not(.js) .js-only { display: none; }
 .get-h { margin-top: 0; font-size: clamp(46px, 6vw, 84px); }
 .not-released { margin-top: 26px; font-size: 15.5px; color: rgba(var(--r-ivory), .72); }
 .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; padding: 28px 0 8px; border-top: 1px solid rgba(var(--r-ivory), .16); font-size: 14px; color: rgba(var(--r-ivory), .68); }
-.foot .sample { margin-left: auto; color: rgba(var(--r-ivory), .52); }
+.foot-end { margin-left: auto; display: grid; gap: 4px; justify-items: end; text-align: right; color: rgba(var(--r-ivory), .52); }
+.foot-end a { color: rgba(var(--r-ivory), .72); text-decoration: underline; text-decoration-color: rgba(var(--r-ivory), .32); text-underline-offset: 3px; }
+.foot-end a:hover { color: var(--ivory); }
 
 /* ------------------------------------------------------------ narrower windows */
 @media (max-width: 1100px) { .links { display: none; } }
@@ -284,7 +285,7 @@ html:not(.js) .js-only { display: none; }
   .sw-name { font-size: 15px; }
   .thumb { border-radius: 8px; margin-bottom: 6px; }
   .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .foot .sample { margin-left: 0; }
+  .foot-end { margin-left: 0; justify-items: start; text-align: left; }
   .topbar { height: 72px; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,11 @@
+# The workflow's assembled site, and a capture work folder kept inside the repository
+/_site/
+/work/
+
+# Editor and system leftovers
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
