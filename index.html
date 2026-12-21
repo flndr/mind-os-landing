@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mind OS: begin one thing</title>
+<meta name="claude:search" content="A landing page for Mind OS, a calm and private notebook and task list for one person. It walks through the app section by section, with real screenshots of the app on its soft blurred landscapes and on light paper. Each section sits in one of the app's five colour schemes, and a switcher puts the whole page into one scheme.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mind OS shows you one task to start and keeps the rest out of sight. A calm, private notebook and task list for one person, sealed on your own devices.">
+<meta name="theme-color" content="#22332E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+<symbol id="mark" viewBox="-120.5 -120.5 241 241"><g fill="currentColor" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path transform="rotate(-6)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(45.43)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(96.86)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(148.29)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(199.71)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(251.14)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(302.57)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/></g></symbol>
+</svg>
+<a class="skip" href="#today">Skip to the content</a>
+<div class="page">
+
+<!-- ======================================================== Lake: the hero and Today -->
+<section id="top" class="sec on-land hero s-lake" data-scheme="lake">
+<div class="pic tall" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/lake-tall.webp" width="860" height="1864">
+<img src="assets/land/lake.webp" width="2400" height="1500" alt="" decoding="async" fetchpriority="high">
+</picture>
+</div>
+<div class="wrap">
+<header class="topbar">
+<a class="brand" href="#top" aria-label="Mind OS"><svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg><span>Mind OS</span></a>
+<nav class="links" aria-label="On this page">
+<a href="#today">Today</a><a href="#capture">Capture</a><a href="#tasks">Tasks</a><a href="#review">Review</a><a href="#phone">Phone</a><a href="#privacy">Privacy</a><a href="#schemes">Schemes</a>
+</nav>
+</header>
+
+<div class="hero-text">
+<p class="crumb"><span>A notebook and task list</span><span class="sl" aria-hidden="true">/</span><span class="c2">for one person</span></p>
+<h1 class="display">Begin one thing.</h1>
+<p class="lead">Mind OS shows you one task to start and keeps the rest out of sight. Everything you write is sealed on your own devices.</p>
+<div class="acts">
+<a class="outline" href="#today">See how it works<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></a>
+<span class="meta">Runs on Linux and Windows, and in your phone’s browser.</span>
+</div>
+</div>
+
+<div class="hero-view">
+<div class="plate win" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/today-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/today-2x.webp" srcset="assets/shots/lake/today-1x.webp 1200w, assets/shots/lake/today-2x.webp 2400w" sizes="(max-width: 1360px) 90vw, 1200px" width="2400" height="1500" alt="Mind OS, Today: one task to start, Write the Q1 staffing proposal, its first step, Start and Not now; the sidebar at the left." decoding="async" fetchpriority="high">
+</picture>
+</div>
+</div>
+
+<div class="row today-row" id="today">
+<div class="c5">
+<p class="lbl">Today</p>
+<h2 class="h2">One task in front. The rest folded away.</h2>
+<p class="p">Today opens on the task to start with and its first concrete step. One action, Start, and you are working. Under a fine line, one quiet row says what else is planned and whether a deadline needs you.</p>
+</div>
+<div class="c7">
+<div class="plate part" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/plan-phone.webp" width="780" height="1480">
+<img src="assets/shots/lake/plan-2x.webp" width="1360" height="822" alt="Today’s plan opened in place: two more tasks for today, deadlines not on today’s plan with Add to today, and earlier plans." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+<dl class="facts strip">
+<div class="fact"><dt>Your order</dt><dd>Open the plan in place and drag the rows into the order you want.</dd></div>
+<div class="fact"><dt>Real deadlines</dt><dd>A task planned for Tuesday and due Friday is not overdue on Wednesday. Only a deadline that has passed is.</dd></div>
+<div class="fact"><dt>Today so far</dt><dd>Finished work gathers by itself. Add something you did that was never on a list.</dd></div>
+<div class="fact"><dt>After a break</dt><dd>Open it after two weeks and Today works at once. Earlier plans wait, folded, until you want them.</dd></div>
+</dl>
+
+<div class="row notnow-row">
+<div class="c8 order-2">
+<div class="plate part" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/notnow-phone.webp" width="780" height="1224">
+<img src="assets/shots/lake/notnow-2x.webp" width="1568" height="611" alt="Not now opened under Start: what is in the way, optional; tomorrow, next week, a date, anytime or someday; the deadline stays Thu 17 Dec." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c4">
+<p class="lbl">Not now</p>
+<h3 class="h3">Put it off, and keep the deadline.</h3>
+<p class="p">Not now offers tomorrow, next week, a date, anytime or someday. The deadline stays where it was. For an important task you can say what is in the way. Picking a day works without an answer.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== paper: capture, the inbox, the notebook -->
+<section id="capture" class="sec paper s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row">
+<div class="c5">
+<p class="lbl">Capture</p>
+<h2 class="h2">Put it down before it slips away.</h2>
+<p class="p"><kbd class="k">Ctrl T</kbd> opens Capture over any screen. A few words are enough: no area, no date, no project. Enter saves it to the inbox and you are back where you were. Esc closes it and keeps the draft.</p>
+<p class="p">Already done records something you finished that was never on a list.</p>
+<p class="p inbox">Later, in the Inbox, each thought becomes a task, a note, or nothing.</p>
+<p class="acts-quiet" aria-label="What an inbox item can become"><span>Make task</span><span>Keep as note</span><span>Discard</span></p>
+</div>
+<div class="c7">
+<div class="plate dlg capture" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/capture-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/capture-2x.webp" width="1280" height="488" alt="The Capture dialog: Thought or Already done, the words Ask Mara who owns the on-call budget next year, and Enter saves it to the inbox." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+
+<div class="row notebook-row" id="notebook">
+<div class="c7 order-2">
+<div class="plate dlg notebook" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/notebook-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/notebook-2x.webp" width="1266" height="1672" alt="A notebook document, Q1 staffing: planning notes, with a to-do that is the task Write the Q1 staffing proposal, a heading and a list of three scenarios." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Notebook</p>
+<h2 class="h2">Notes where a line becomes a task.</h2>
+<p class="p">Write in blocks: headings, lists, quotes, dividers. Type [] at the start of a line, or press <kbd class="k">Ctrl Shift T</kbd>, and it becomes a to-do.</p>
+<p class="p">Every to-do is a real task. It shows in Tasks with its project, and ticking it in either place ticks both.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Fjord: working on a task -->
+<section id="working" class="sec on-land s-fjord" data-scheme="fjord">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/fjord-tall.webp" width="860" height="1864">
+<img src="assets/land/fjord.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Fjord</p>
+<div class="wrap">
+<div class="row mid">
+<div class="c4">
+<p class="lbl">Working on a task</p>
+<h2 class="h2">Start, and only the task remains.</h2>
+<p class="p">The sidebar and the plan step aside. What stays: the task, its first step, why it matters and your notes.</p>
+<p class="p">Complete when it is done, or leave with <kbd class="k">Esc</kbd>. Today keeps it ready to resume.</p>
+<p class="p">A timer only if you want one. When it ends, it says so, and nothing else happens.</p>
+</div>
+<div class="c8">
+<div class="plate win" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/working-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/working-2x.webp" width="1568" height="1120" alt="Working on a task: Write the Q1 staffing proposal, its first step, why it matters, its notes, Complete, Leave and Set a timer." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== paper: tasks, list and matrix -->
+<section id="tasks" class="sec paper s-fjord" data-scheme="fjord">
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Tasks</p>
+<h2 class="h2">See enough to decide.</h2>
+<p class="p">Every open task, grouped by priority: Do first, Schedule, Delegate, Let go, and those not placed yet. Drag a task into another group, or switch to the matrix and place it there.</p>
+</div>
+<div class="c6 below-head">
+<p class="p">Placing changes importance and urgency, nothing else. Delegate sends nothing. Let go deletes nothing.</p>
+<p class="p">The order comes from fixed rules, not a model: how close a deadline is, where the task sits in the matrix, whether someone is waiting.</p>
+<div class="seg" role="group" aria-label="Show the tasks as" hidden><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="matrix" aria-pressed="false">Matrix</button></div>
+</div>
+</div>
+<div class="tv">
+<div class="plate win list" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/tasks-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/tasks-2x.webp" width="2400" height="1525" alt="Tasks, grouped by priority: Do first, Schedule, Delegate and Let go, with their projects, deadlines and estimates; In numbers and Coming up at the right." loading="lazy" decoding="async">
+</picture>
+</div>
+<div class="plate win matrix" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/matrix-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/matrix-2x.webp" width="2400" height="1525" alt="Tasks as a matrix: Do first, Schedule, Delegate and Let go, the tasks not placed yet in a strip above." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Dusk: the Focus Review -->
+<section id="review" class="sec on-land s-dusk" data-scheme="dusk">
+<div class="pic right" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/dusk-tall.webp" width="860" height="1864">
+<img src="assets/land/dusk.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Dusk</p>
+<div class="wrap">
+<div class="row mid">
+<div class="c8 order-2">
+<div class="plate win" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dusk/review-phone.webp" width="780" height="1688">
+<img src="assets/shots/dusk/review-2x.webp" width="1568" height="1120" alt="A Focus Review card: Do I want to do this? Write the Q1 staffing proposal. No is chosen, and under it: what is in the way, too big, unclear, boring or waiting on someone." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c4">
+<p class="lbl">Focus Review</p>
+<h2 class="h2">Do I want to do this?</h2>
+<p class="p">When you choose, one area at a time: at most seven tasks, one question each. No, Unsure or Yes, with a click or the arrow keys.</p>
+<p class="p">After No, one more: what is in the way? Too big, unclear, boring, or waiting on someone. At the end, one helpful step at most, such as five minutes on the task you called boring.</p>
+<p class="p quiet-p">Importance, dates and your order are unchanged. No scores, no streaks, no next round.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== ground: areas, projects, the context -->
+<section id="areas" class="sec ground s-dusk" data-scheme="dusk">
+<div class="wrap">
+<div class="row">
+<div class="c5">
+<p class="lbl">Areas and projects</p>
+<h2 class="h2">Every task has a place.</h2>
+<p class="p">An area is a lasting part of your life, like Leadership and management, or Family. Each has its own soft colour, a small dot wherever it is named.</p>
+<p class="p">A project sits inside one area, with the outcome you want and a due date.</p>
+<ul class="palette" aria-label="The eight area colours">
+<li><span class="adot" style="background: var(--area-sage)"></span><span>Sage</span></li>
+<li><span class="adot" style="background: var(--area-sky)"></span><span>Sky</span></li>
+<li><span class="adot" style="background: var(--area-lavender)"></span><span>Lavender</span></li>
+<li><span class="adot" style="background: var(--area-rose)"></span><span>Rose</span></li>
+<li><span class="adot" style="background: var(--area-apricot)"></span><span>Apricot</span></li>
+<li><span class="adot" style="background: var(--area-butter)"></span><span>Butter</span></li>
+<li><span class="adot" style="background: var(--area-mint)"></span><span>Mint</span></li>
+<li><span class="adot" style="background: var(--area-stone)"></span><span>Stone</span></li>
+</ul>
+</div>
+<div class="c7">
+<div class="plate win" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dusk/projects-phone.webp" width="780" height="1688">
+<img src="assets/shots/dusk/projects-2x.webp" width="1360" height="989" alt="Projects, active, by area: each with the outcome it is for, its progress and its due date." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+<div class="row ctx-row">
+<div class="c5">
+<p class="lbl">Work, Private or Both</p>
+<h3 class="h3">One switch for the whole app.</h3>
+<p class="p">At the top of every page. Choose Private in the evening and work stays out of sight on Today and in your lists. The inbox, the notebook and search always show both.</p>
+</div>
+<div class="c7 center">
+<div class="plate dlg menu context" data-narrow="detail">
+<img src="assets/shots/dusk/context-2x.webp" width="472" height="440" alt="The menu under Work: Work, work areas only; Private, private areas only; Both, everything." loading="lazy" decoding="async">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Dune: the phone -->
+<section id="phone" class="sec on-land s-dune" data-scheme="dune">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/dune-tall.webp" width="860" height="1864">
+<img src="assets/land/dune.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Dune</p>
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">On your phone</p>
+<h2 class="h2">The same app, in your phone’s browser.</h2>
+</div>
+<div class="c6 below-head">
+<p class="p">Add Mind OS to the Home Screen and it opens like an app. It starts and works offline. Changes wait on the phone and sync with your server when there is a connection.</p>
+<p class="p">Browse opens every page. Capture sits under your thumb.</p>
+</div>
+</div>
+<div class="phones">
+<div class="plate phone"><img src="assets/shots/dune/today-phone.webp" width="780" height="1688" alt="Today on a phone: the task, its first step, Start and Not now, and the round Capture button." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/dune/tasks-phone.webp" width="780" height="1688" alt="Tasks on a phone, grouped by priority, with New task at the foot." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/dune/menu-phone.webp" width="780" height="1688" alt="The phone’s menu over the landscape: every page, the pinned projects, Settings, Help and Lock, and synced just now." loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== paper: search and keys -->
+<section id="keys" class="sec paper s-dune" data-scheme="dune">
+<div class="wrap">
+<div class="row">
+<div class="c7">
+<div class="plate dlg" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dune/search-phone.webp" width="780" height="1688">
+<img src="assets/shots/dune/search-2x.webp" width="1360" height="870" alt="Search everything for staff: tasks, a project and documents, each with its place; Ctrl Enter marks a task done, with Undo." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Search and keys</p>
+<h2 class="h2">Everything is a few keys away.</h2>
+<p class="p">One search over tasks, projects, areas, documents, the inbox and what you did. It forgives: “wqs” finds “Write the Q1 staffing proposal”. <kbd class="k">Ctrl Enter</kbd> completes a task right from the results, with Undo.</p>
+<p class="p">One sidebar, Today included. Fold it to a rail of icons; rest the pointer on the rail and it opens over the page.</p>
+</div>
+</div>
+<dl class="facts keys" aria-label="Keyboard shortcuts">
+<div class="fact"><dt><kbd class="k">Ctrl T</kbd></dt><dd>Capture a thought</dd></div>
+<div class="fact"><dt><kbd class="k">Ctrl N</kbd></dt><dd>A new task, or the page’s own new thing</dd></div>
+<div class="fact"><dt><kbd class="k">Ctrl F</kbd></dt><dd>Search everything</dd></div>
+<div class="fact"><dt><kbd class="k">Ctrl M</kbd></dt><dd>Fold the sidebar to its icons, or open it again</dd></div>
+<div class="fact"><dt><kbd class="k">Esc</kbd></dt><dd>Leave a task for Today, where it waits as Resume</dd></div>
+<div class="fact"><dt><kbd class="k">←</kbd> <kbd class="k">↓</kbd> <kbd class="k">→</kbd></dt><dd>No, Unsure and Yes in a Focus Review</dd></div>
+<div class="fact"><dt><kbd class="k">Ctrl Shift T</kbd></dt><dd>Lines in a document become to-dos</dd></div>
+</dl>
+</div>
+</section>
+
+<!-- ======================================================== Night: privacy -->
+<section id="privacy" class="sec on-land s-night" data-scheme="night">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/night-tall.webp" width="860" height="1864">
+<img src="assets/land/night.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Night</p>
+<div class="wrap">
+<div class="row">
+<div class="c5">
+<p class="lbl">Private by design</p>
+<h2 class="h2">Sealed before it leaves your device.</h2>
+<p class="p">Everything you write is encrypted on your device before it is stored or sent. The database file, the network and your server only ever hold sealed data. Readable content and the keys exist in one place: the app’s memory while it is unlocked.</p>
+<p class="p quiet-p">No account with a company. No third-party scripts. And sync is optional: without a server, everything stays on one device.</p>
+</div>
+<div class="c7 center">
+<div class="plate part unlock" data-narrow="detail">
+<img src="assets/shots/night/unlock-2x.webp" width="960" height="956" alt="Unlock: Mind OS, locked; the master password, Unlock, and Use the recovery key instead." loading="lazy" decoding="async">
+</div>
+</div>
+</div>
+<dl class="facts two">
+<div class="fact"><dt>Every record</dt><dd>Sealed with XChaCha20-Poly1305: tasks, projects, documents, the inbox, plans, reviews and settings. Even what kind of record each one is.</dd></div>
+<div class="fact"><dt>Your password</dt><dd>Turned into a key with Argon2id. It is never stored and never sent anywhere.</dd></div>
+<div class="fact"><dt>Recovery key</dt><dd>The second way in: 55 characters, shown once when the vault is made. Keep it on paper.</dd></div>
+<div class="fact"><dt>Your server</dt><dd>Stores and returns sealed records. It holds no keys, so it cannot read, change or make one.</dd></div>
+<div class="fact"><dt>A new device</dt><dd>Joins with a one-time code from a device you already use. Your password, typed on the new device, opens it and goes nowhere else.</dd></div>
+<div class="fact"><dt>Locking</dt><dd>On request, after a while idle and when the window closes: the keys and everything readable leave memory. Nothing readable is written to disk.</dd></div>
+<div class="fact"><dt>Backups</dt><dd>One file with every record exactly as stored: sealed. Keep it anywhere. It opens with your password or the recovery key.</dd></div>
+<div class="fact"><dt>In plain view</dt><dd>Random record ids, their sizes and versions, and when they change. The rest is sealed.</dd></div>
+</dl>
+<div class="limits">
+<p class="lbl">What it cannot protect against</p>
+<dl class="facts two">
+<div class="fact"><dt>Your computer</dt><dd>A compromised computer or operating system, a keylogger, or the app left unlocked.</dd></div>
+<div class="fact"><dt>Its memory</dt><dd>Locking clears the keys as well as it can, but the operating system may keep a copy where the app cannot reach it.</dd></div>
+<div class="fact"><dt>A stolen server</dt><dd>Whoever takes the server’s database can try passwords against it, one slow Argon2id run per guess. A long master password makes that hopeless.</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== ground: the colour schemes -->
+<section id="schemes" class="sec ground s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Colour schemes</p>
+<h2 class="h2">Five landscapes. Choose yours.</h2>
+</div>
+<div class="c6 below-head">
+<p class="p">On the way down you have passed all five. A scheme changes the colours and the picture, nothing else: the same words, the same places.<span class="js-only"> Choose one here, and the whole page follows.</span></p>
+</div>
+</div>
+<div class="switcher" role="group" aria-label="Colour scheme of this page" hidden>
+<button type="button" class="sw" data-choose="lake" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/lake-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Lake</span><span class="sw-note">A lake at dusk. The default.</span></button>
+<button type="button" class="sw" data-choose="fjord" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/fjord-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Fjord</span><span class="sw-note">A still fjord under a pale sky.</span></button>
+<button type="button" class="sw" data-choose="dusk" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/dusk-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dusk</span><span class="sw-note">Evening, after the sun.</span></button>
+<button type="button" class="sw" data-choose="dune" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/dune-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dune</span><span class="sw-note">Early light over the dunes.</span></button>
+<button type="button" class="sw" data-choose="night" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/night-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Night</span><span class="sw-note">A lake at night. The dark one.</span></button>
+</div>
+<ul class="schemes-static" aria-label="The five colour schemes">
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/lake-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Lake</span><span class="sw-note">A lake at dusk. The default.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/fjord-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Fjord</span><span class="sw-note">A still fjord under a pale sky.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/dusk-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dusk</span><span class="sw-note">Evening, after the sun.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/dune-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dune</span><span class="sw-note">Early light over the dunes.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/night-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Night</span><span class="sw-note">A lake at night. The dark one.</span></li>
+</ul>
+<p class="reset-line" hidden><button type="button" class="reset" aria-pressed="true">One scheme per section, as you scrolled</button><span>In the app: Settings, Appearance, chosen on each device.</span></p>
+<div class="stage">
+<div class="win-a plate win">
+<img src="assets/shots/lake/today-2x.webp" srcset="assets/shots/lake/today-1x.webp 1200w, assets/shots/lake/today-2x.webp 2400w" sizes="(max-width: 1360px) 80vw, 984px" width="2400" height="1500" alt="Today in the chosen colour scheme." loading="lazy" decoding="async">
+</div>
+<div class="win-b plate win">
+<img src="assets/shots/lake/tasks-2x.webp" width="2400" height="1525" alt="Tasks in the chosen colour scheme." loading="lazy" decoding="async">
+</div>
+</div>
+<div class="stage-phones">
+<div class="plate phone"><img src="assets/shots/lake/today-phone.webp" width="780" height="1688" alt="Today on a phone, in the chosen colour scheme." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/lake/tasks-phone.webp" width="780" height="1688" alt="Tasks on a phone, in the chosen colour scheme." loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Lake: the end -->
+<section id="end" class="sec on-land s-lake" data-scheme="lake">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/lake-tall.webp" width="860" height="1864">
+<img src="assets/land/lake.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<div class="wrap">
+<div class="get">
+<h2 class="display get-h">Close it sooner. It remembers the rest.</h2>
+<p class="lead">Mind OS runs on Linux and Windows, and as a web app in your phone’s browser.</p>
+<p class="not-released">Mind OS is a personal project and is not publicly released.</p>
+</div>
+<footer class="foot">
+<a class="brand small" href="#top" aria-label="Mind OS, back to the top"><svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg><span>Mind OS</span></a>
+<p>A calm, private notebook and task list for one person.</p>
+<p class="sample">The people and tasks shown are sample content.</p>
+</footer>
+</div>
+</section>
+
+</div>
+</body>
+</html>
