@@ -331,6 +331,10 @@ html:not(.js) .js-only { display: none; }
 .schemes-static { margin-top: 48px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); }
 .schemes-static .thumb { margin-bottom: 10px; }
 .js .schemes-static { display: none; }
+/* German's longest name, „Dämmerung“, is 5.77 times its size wide: where a column is narrower than that, the names
+   take their size from the column (cqi, the column's width), so none runs into the next. */
+:lang(de) .sw { container-type: inline-size; }
+:lang(de) .sw-name { font-size: min(24px, 100cqi / 5.9); }
 .reset-line { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 14.5px; color: var(--ink-muted); }
 .reset { min-height: 44px; font-size: 15px; font-weight: 500; color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--ink-faint); text-underline-offset: 4px; }
 .reset[aria-pressed="true"] { color: var(--ink-dim); text-decoration-color: transparent; cursor: default; }
@@ -405,6 +409,7 @@ html:not(.js) .js-only { display: none; }
   .switcher, .schemes-static { gap: 8px; }
   .sw-note { display: none; }
   .sw-name { font-size: 15px; }
+  :lang(de) .sw-name { font-size: min(15px, 100cqi / 5.9); }
   .thumb { border-radius: 8px; margin-bottom: 6px; }
   .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot-end { margin-left: 0; justify-items: start; text-align: left; }
@@ -416,6 +421,10 @@ html:not(.js) .js-only { display: none; }
   .bar .wrap { gap: 10px; }
   .bar .brand { font-size: 22px; gap: 10px; }
   .bar .brand svg { width: 26px; height: 26px; }
+}
+/* A narrow phone, German: in five columns „Dämmerung“ would be under 12px; in three it keeps the phone's 15. */
+@media (max-width: 520px) {
+  :lang(de) .switcher, :lang(de) .schemes-static { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
