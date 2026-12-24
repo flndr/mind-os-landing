@@ -3,7 +3,7 @@
 // picture a PNG in --out. Options (browse.mjs passes them through):
 //
 //   --run       seed | measure | hero | details | tasks | projects | work | phone | phonetall | phonework
-//   --scheme    lake | fjord | dusk | dune | night (the app's colour scheme, set as Settings does it)
+//   --scheme    lake | fjord | dusk | dune | night | basalt (the app's colour scheme, set as Settings does it)
 //   --language  en | de (browse.mjs stores it for the page before the first load, so the app and,
 //               on the seed run, its sample world are in that language)
 //   --out       the folder for this scheme's PNGs

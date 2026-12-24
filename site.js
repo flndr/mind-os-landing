@@ -17,12 +17,12 @@
  */
 (function () {
   "use strict";
-  var SCHEMES = ["lake", "fjord", "dusk", "dune", "night"];
+  var SCHEMES = ["lake", "fjord", "dusk", "dune", "night", "basalt"];
   // The schemes' names as the app has them in the page's language (German: settings-words.de.ts).
   var NAMES = document.documentElement.lang === "de"
-    ? { lake: "See", fjord: "Fjord", dusk: "Dämmerung", dune: "Düne", night: "Nacht" }
-    : { lake: "Lake", fjord: "Fjord", dusk: "Dusk", dune: "Dune", night: "Night" };
-  var PATH = /(assets\/(?:land|shots)\/)(lake|fjord|dusk|dune|night)/g;
+    ? { lake: "See", fjord: "Fjord", dusk: "Dämmerung", dune: "Düne", night: "Nacht", basalt: "Basalt" }
+    : { lake: "Lake", fjord: "Fjord", dusk: "Dusk", dune: "Dune", night: "Night", basalt: "Basalt" };
+  var PATH = /(assets\/(?:land|shots)\/)(lake|fjord|dusk|dune|night|basalt)/g;
 
   function inScheme(text, scheme) {
     return text.replace(PATH, function (_, prefix) { return prefix + scheme; });
@@ -66,7 +66,7 @@
       if (box.top <= middle && box.bottom > middle) { under = sections[i]; break; }
     }
     var kind = !under || under.classList.contains("on-land") ? "land" : under.classList.contains("ground") ? "ground" : "paper";
-    var scheme = (under && under.className.match(/\bs-(lake|fjord|dusk|dune|night)\b/)) || [null, "lake"];
+    var scheme = (under && under.className.match(/\bs-(lake|fjord|dusk|dune|night|basalt)\b/)) || [null, "lake"];
     bar.className = "bar s-" + scheme[1] + " over-" + kind + (window.scrollY < 8 ? " at-top" : "");
   }
 

@@ -8,7 +8,7 @@ Mind OS is a personal, AI-assisted notebook and to-do app. It shows you one task
 
 **The page: https://flndr.github.io/mind-os-landing/** (in German: https://flndr.github.io/mind-os-landing/de.html)
 
-This repository is that landing page, in English and German. It walks through the app section by section, using real screenshots: the English page shows the app in English, the German page the app in German. Each section stands in one of the app's five colour schemes, and a switcher near the end puts the whole page into one scheme.
+This repository is that landing page, in English and German. It walks through the app section by section, using real screenshots: the English page shows the app in English, the German page the app in German. Each section stands in one of the app's six colour schemes, and a switcher near the end puts the whole page into one scheme.
 
 ## Status
 
@@ -20,7 +20,7 @@ Mind OS is a personal, self-hosted project and is not publicly released. There i
 |---|---|
 | `index.html` | The page in English: its words, its sections and every picture with its size |
 | `de.html` | The same page in German; the same elements in the same order, only the words differ |
-| `styles.css` | The look, with the five colour schemes as CSS variables; the first screen's two windows are laid over each other here |
+| `styles.css` | The look, with the six colour schemes as CSS variables; the first screen's two windows are laid over each other here |
 | `site.js` | The scheme switcher, the List / Matrix switch, the bar's ground as you scroll, the Contents menu of narrow windows, and the language switch opening the same section; without it the page is complete, and the two switches stay hidden |
 | `assets/shots/` | Screenshots of the app, per scheme: desktop at twice their size on the page, and phone screens for narrow windows; the English ones in `assets/shots/<scheme>/`, the German ones in `assets/shots/<scheme>/de/` |
 | `assets/land/` | The app's landscape pictures and its grain tile |
@@ -43,7 +43,7 @@ Any static web server will do.
 
 ## How the screenshots are made
 
-`scripts/capture.sh` takes the pictures again from the running app, in English and in German: for each language a fresh development copy filled with the app's invented sample data, told in that language, on a fixed Tuesday in December, in each of the five schemes (`scripts/shots.mjs` says how each picture is taken). The English pictures go into `assets/shots/<scheme>/`, the German ones into `assets/shots/<scheme>/de/`. The page's first screen is not a picture of its own: it lays two of them over each other, Today and the task list. The script needs the app's own repository, which is private, along with its development tools, so others cannot run it. The people and tasks in the pictures are sample content.
+`scripts/capture.sh` takes the pictures again from the running app, in English and in German: for each language a fresh development copy filled with the app's invented sample data, told in that language, on a fixed Tuesday in December, in each of the six schemes (`scripts/shots.mjs` says how each picture is taken). The English pictures go into `assets/shots/<scheme>/`, the German ones into `assets/shots/<scheme>/de/`. The page's first screen is not a picture of its own: it lays two of them over each other, Today and the task list. The script needs the app's own repository, which is private, along with its development tools, so others cannot run it. The people and tasks in the pictures are sample content.
 
 The assistant's pictures (`assistant-*` and `assist-*`) are taken with a scripted stand-in for the AI provider, with no real requests; that tooling stays in the app's repository, so `capture.sh` leaves those pictures as they are.
 

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Takes the screenshots of the landing page again from the real app, in English and in German and in all
-# five colour schemes, and writes them as WebP: the English ones into assets/shots/<scheme>/, the German
+# six colour schemes, and writes them as WebP: the English ones into assets/shots/<scheme>/, the German
 # ones into assets/shots/<scheme>/de/. Also copies the app's landscape pictures into assets/land/.
 #
 #   sh scripts/capture.sh                          # both languages, one after the other (about 25 minutes)
@@ -41,7 +41,7 @@ MINDOS="$(cd "$MINDOS" && pwd)"
 ENGINE_PORT="${ENGINE_PORT:-7491}"
 UI_PORT="${UI_PORT:-5691}"
 GATEWAY_PORT="${GATEWAY_PORT:-7498}"
-SCHEMES="${SCHEMES:-lake fjord dusk dune night}"
+SCHEMES="${SCHEMES:-lake fjord dusk dune night basalt}"
 LANGUAGES="${LANGUAGES:-en de}"
 QUALITY="${QUALITY:-82}"
 

@@ -2,8 +2,8 @@
  * Mind OS, the landing page. One stylesheet, no build step.
  *
  * The look is the app's own: Playfair Display for headings, Inter for
- * everything else, the five colour schemes with their landscapes. Every section names its scheme with a class
- * (.s-lake … .s-night); the variables below give each scheme its colours, so
+ * everything else, the six colour schemes with their landscapes. Every section names its scheme with a class
+ * (.s-lake … .s-basalt); the variables below give each scheme its colours, so
  * a section, and every picture in it, follows its class. site.js changes the
  * classes when a visitor chooses one scheme for the whole page.
  */
@@ -29,6 +29,7 @@
 .s-dusk{--page:#FDFCFC;--ground:#EAE4EA;--selected:#ECE3EB;--ink:#231922;--ink-soft:#3F333F;--ink-muted:#6C5E6A;--ink-dim:#968894;--ink-faint:#C0B4BE;--hairline:#E3DBE1;--rowline:#EFE9EE;--hairline-ground:#D9CED7;--control:#D4C9D2;--kbd:#E3DBE1;--action:#4D2549;--action-hover:#3B1B38;--action-ink:#FFFFFF;--ivory:#FFF5F0;--ivory-pill:#F8ECE8;--pill-ink:#2A1B28;--glow:#FFCB8E;--lake:#2B2233;--shade:#150C17;--vignette:#120A14;--shadow-paper:#1E0C1C;--shadow-land:#0E060E;--r-ivory:255,245,240;--r-shade:21,12,23;--r-lake:43,34,51;--r-vignette:18,10,20;--r-shadow-paper:30,12,28;--r-shadow-land:14,6,14;--r-ink:35,25,34;--r-ground:234,228,234;--r-page:253,252,252;--area-sage:#8DAA7E;--area-sky:#7AA2C4;--area-lavender:#9B8CC4;--area-rose:#CF8CA0;--area-apricot:#DDA062;--area-butter:#C9B04E;--area-mint:#6FB3A4;--area-stone:#9A8E7E;--scrim:1.1;--vignette-strength:0.3}
 .s-dune{--page:#FDFCFA;--ground:#F0E8DD;--selected:#F1E6D6;--ink:#2A1F17;--ink-soft:#46392F;--ink-muted:#746559;--ink-dim:#9C8D80;--ink-faint:#C6BAAD;--hairline:#E7DED3;--rowline:#F0EAE2;--hairline-ground:#DFD2C2;--control:#D9CCBC;--kbd:#E7DED3;--action:#8A3A20;--action-hover:#712E18;--action-ink:#FFFFFF;--ivory:#FFF8EE;--ivory-pill:#FBF1E3;--pill-ink:#2D2018;--glow:#FFA68F;--lake:#3A2A20;--shade:#1C1009;--vignette:#180E08;--shadow-paper:#2A1408;--shadow-land:#140A04;--r-ivory:255,248,238;--r-shade:28,16,9;--r-lake:58,42,32;--r-vignette:24,14,8;--r-shadow-paper:42,20,8;--r-shadow-land:20,10,4;--r-ink:42,31,23;--r-ground:240,232,221;--r-page:253,252,250;--area-sage:#8DAA7E;--area-sky:#7AA2C4;--area-lavender:#9B8CC4;--area-rose:#CF8CA0;--area-apricot:#DDA062;--area-butter:#C9B04E;--area-mint:#6FB3A4;--area-stone:#9A8E7E;--scrim:1.3;--vignette-strength:0.32}
 .s-night{--page:#11161D;--ground:#0B0E14;--selected:#1B2432;--ink:#DDE3EA;--ink-soft:#AAB3BF;--ink-muted:#7D8896;--ink-dim:#5C6675;--ink-faint:#414A57;--hairline:#222A35;--rowline:#1A212A;--hairline-ground:#1A2029;--control:#2A3340;--kbd:#2A3340;--action:#7598D0;--action-hover:#8AABDC;--action-ink:#0B1220;--ivory:#EEE9DF;--ivory-pill:#DCE4EF;--pill-ink:#0D1523;--glow:#F2A784;--lake:#0A0F17;--shade:#03060B;--vignette:#020409;--shadow-paper:#000000;--shadow-land:#000000;--r-ivory:238,233,223;--r-shade:3,6,11;--r-lake:10,15,23;--r-vignette:2,4,9;--r-shadow-paper:0,0,0;--r-shadow-land:0,0,0;--r-ink:221,227,234;--r-ground:11,14,20;--r-page:17,22,29;--area-sage:#738B69;--area-sky:#6787A6;--area-lavender:#8277A6;--area-rose:#A97686;--area-apricot:#B4855A;--area-butter:#A1904C;--area-mint:#5F968A;--area-stone:#80776A;--scrim:0.7;--vignette-strength:0.34}
+.s-basalt{--page:#141414;--ground:#0D0D0D;--selected:#232323;--ink:#E0E0E0;--ink-soft:#B0B0B0;--ink-muted:#858585;--ink-dim:#636363;--ink-faint:#474747;--hairline:#272727;--rowline:#1E1E1E;--hairline-ground:#1E1E1E;--control:#313131;--kbd:#313131;--action:#CBAE5E;--action-hover:#D9BF73;--action-ink:#121212;--ivory:#ECE9E4;--ivory-pill:#E7DAB4;--pill-ink:#131313;--glow:#F2A784;--lake:#0C0C0C;--shade:#050505;--vignette:#030303;--shadow-paper:#000000;--shadow-land:#000000;--r-ivory:236,233,228;--r-shade:5,5,5;--r-lake:12,12,12;--r-vignette:3,3,3;--r-shadow-paper:0,0,0;--r-shadow-land:0,0,0;--r-ink:224,224,224;--r-ground:13,13,13;--r-page:20,20,20;--area-sage:#738B69;--area-sky:#6787A6;--area-lavender:#8277A6;--area-rose:#A97686;--area-apricot:#B4855A;--area-butter:#A1904C;--area-mint:#5F968A;--area-stone:#80776A;--scrim:0.7;--vignette-strength:0.34}
 
 /* ------------------------------------------------------------ basics */
 *, *::before, *::after { box-sizing: border-box; }
@@ -209,14 +210,14 @@ svg { flex-shrink: 0; display: block; }
 .win img { border-radius: 12px; }
 .on-land .win img { box-shadow: 0 0 0 1px rgba(var(--r-ivory), .14), 0 30px 90px rgba(var(--r-shadow-land), .46), 0 6px 18px rgba(var(--r-shadow-land), .2); }
 .paper .win img, .ground .win img { box-shadow: 0 0 0 1px var(--hairline), 0 24px 64px rgba(var(--r-shadow-paper), .12); }
-.s-night.paper .win img, .s-night.ground .win img { box-shadow: 0 0 0 1px var(--control), 0 24px 64px rgba(0, 0, 0, .5); }
+.s-night.paper .win img, .s-night.ground .win img, .s-basalt.paper .win img, .s-basalt.ground .win img { box-shadow: 0 0 0 1px var(--control), 0 24px 64px rgba(0, 0, 0, .5); }
 /* A detail on the landscape (the plan, the chooser, Unlock): a cut of the picture with soft corners. */
 .part img { border-radius: 14px; box-shadow: 0 0 0 1px rgba(var(--r-ivory), .12), 0 24px 70px rgba(var(--r-shadow-land), .4); }
 /* A dialog or a menu, as it floats in the app (its own corners). */
 .dlg { max-width: 100%; }
 .dlg img { border-radius: 18px; box-shadow: 0 0 0 1px var(--hairline), 0 24px 70px rgba(var(--r-shadow-paper), .2), 0 2px 8px rgba(var(--r-shadow-paper), .08); }
 .dlg.menu img { border-radius: 14px; }
-.s-night .dlg img { box-shadow: 0 0 0 1px var(--control), 0 24px 70px rgba(0, 0, 0, .55); }
+.s-night .dlg img, .s-basalt .dlg img { box-shadow: 0 0 0 1px var(--control), 0 24px 70px rgba(0, 0, 0, .55); }
 /* A phone screen. */
 .phone img { border-radius: 26px; }
 .on-land .phone img { box-shadow: 0 0 0 1px rgba(var(--r-ivory), .16), 0 30px 80px rgba(var(--r-shadow-land), .5); }
@@ -233,7 +234,7 @@ html:not(.js) .js-only { display: none; }
 .as-row { margin-top: clamp(64px, 8vw, 120px); align-items: center; }
 /* A part of a conversation: its own light ground, soft corners, a hairline. */
 .chat img { border-radius: 14px; box-shadow: 0 0 0 1px var(--hairline-ground), 0 18px 48px rgba(var(--r-shadow-paper), .1); }
-.s-night .chat img { box-shadow: 0 0 0 1px var(--control), 0 18px 48px rgba(0, 0, 0, .5); }
+.s-night .chat img, .s-basalt .chat img { box-shadow: 0 0 0 1px var(--control), 0 18px 48px rgba(0, 0, 0, .5); }
 .as-facts { margin-top: clamp(64px, 8vw, 110px); }
 .as-where { margin-top: 26px; font-size: 15.5px; color: var(--ink-muted); }
 
@@ -318,7 +319,7 @@ html:not(.js) .js-only { display: none; }
 .keys dt { font-weight: 400; }
 
 /* ------------------------------------------------------------ the colour schemes */
-.switcher { margin-top: 48px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); }
+.switcher { margin-top: 48px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); }
 .sw { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; color: var(--ink); border-radius: 14px; }
 .thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; margin-bottom: 10px; box-shadow: 0 0 0 1px var(--hairline-ground); transition: box-shadow .3s ease; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
@@ -328,7 +329,7 @@ html:not(.js) .js-only { display: none; }
 .sw[aria-pressed="true"] .sw-name { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; text-decoration-color: var(--action); }
 .sw:hover .thumb { box-shadow: 0 0 0 2px var(--ground), 0 0 0 4px var(--control); }
 .sw[aria-pressed="true"]:hover .thumb { box-shadow: 0 0 0 2px var(--ground), 0 0 0 4px var(--action); }
-.schemes-static { margin-top: 48px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); }
+.schemes-static { margin-top: 48px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 2vw, 28px); }
 .schemes-static .thumb { margin-bottom: 10px; }
 .js .schemes-static { display: none; }
 /* German's longest name, „Dämmerung“, is 5.77 times its size wide: where a column is narrower than that, the names
@@ -422,9 +423,10 @@ html:not(.js) .js-only { display: none; }
   .bar .brand { font-size: 22px; gap: 10px; }
   .bar .brand svg { width: 26px; height: 26px; }
 }
-/* A narrow phone, German: in five columns „Dämmerung“ would be under 12px; in three it keeps the phone's 15. */
+/* A narrow phone: the six schemes in two rows of three. In six columns „Dämmerung“ would shrink to 9px on a phone
+   390 wide; in three it keeps nearly the phone's 15. */
 @media (max-width: 520px) {
-  :lang(de) .switcher, :lang(de) .schemes-static { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
+  .switcher, .schemes-static { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

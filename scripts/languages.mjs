@@ -16,7 +16,7 @@ const site = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const BASE = "https://flndr.github.io/mind-os-landing/"
 const pages = { en: { file: "index.html", url: BASE }, de: { file: "de.html", url: `${BASE}de.html` } }
 const WORDS = new Set(["alt", "aria-label", "title", "aria-current"])
-const SHOT = /assets\/shots\/(?:lake|fjord|dusk|dune|night)\/(?:de\/)?/g
+const SHOT = /assets\/shots\/(?:lake|fjord|dusk|dune|night|basalt)\/(?:de\/)?/g
 const SIZE = new Set(["width", "height"])
 
 /** The body's tags, one line each, with every attribute but the words; line numbers for the message. */
@@ -63,7 +63,7 @@ for (const [lang, page] of Object.entries(pages)) {
   if (!new RegExp(`<a href="${page.file}" hreflang="${lang}" lang="${lang}" aria-current="page">`).test(html)) fail(`${page.file}: its own language link is not marked current`)
   // Each page shows the screenshots of its own language.
   const body = html.slice(html.indexOf("<body>"))
-  const shots = [...body.matchAll(/assets\/shots\/(?:lake|fjord|dusk|dune|night)\/(de\/)?[^"\s,]+/g)]
+  const shots = [...body.matchAll(/assets\/shots\/(?:lake|fjord|dusk|dune|night|basalt)\/(de\/)?[^"\s,]+/g)]
   const other = shots.filter((m) => (lang === "de") !== !!m[1]).map((m) => m[0])
   if (other.length) fail(`${page.file}: screenshots of the other language: ${[...new Set(other)].slice(0, 3).join(", ")}`)
 }
