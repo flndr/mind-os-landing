@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mind OS – ein Privatprojekt von Tom Flander</title>
+<meta name="claude:search" content="Die deutsche Fassung der Projektseite von Mind OS, einer persönlichen, KI-gestützten Notiz- und Aufgaben-App und einem selbst gehosteten Privatprojekt von Tom Flander. Sie führt Abschnitt für Abschnitt durch die App, mit echten Bildschirmfotos der App auf Deutsch: Heute, der Assistent, Festhalten, die Aufgaben, der Fokus-Check, das Handy und eine Zeichnung, wie alles auf dem Gerät verschlüsselt wird. Jeder Abschnitt steht in einem der fünf Farbschemata der App, und ein Umschalter setzt die ganze Seite in eines davon.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eine KI-gestützte Notiz- und Aufgaben-App, die dir eine Aufgabe zum Anfangen zeigt und den Rest aus dem Blick nimmt, versiegelt auf deinen eigenen Geräten. Ein Privatprojekt von Tom Flander.">
+<meta name="theme-color" content="#22332E">
+<link rel="canonical" href="https://flndr.github.io/mind-os-landing/de.html">
+<link rel="alternate" hreflang="en" href="https://flndr.github.io/mind-os-landing/">
+<link rel="alternate" hreflang="de" href="https://flndr.github.io/mind-os-landing/de.html">
+<link rel="alternate" hreflang="x-default" href="https://flndr.github.io/mind-os-landing/">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mind OS">
+<meta property="og:title" content="Mind OS – ein Privatprojekt von Tom Flander">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:description" content="Eine persönliche, KI-gestützte Notiz- und Aufgaben-App. Sie zeigt dir eine Aufgabe zum Anfangen und nimmt den Rest aus dem Blick.">
+<meta property="og:url" content="https://flndr.github.io/mind-os-landing/de.html">
+<meta property="og:image" content="https://flndr.github.io/mind-os-landing/assets/social-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mind OS: Der Planer, den ich wollte. Eine persönliche, KI-gestützte Notiz- und Aufgaben-App. Zwei Fenster der App auf hellgrünem Grund: „Heute“ mit einer Aufgabe zum Anfangen vor einer weichen Landschaft, einem See in der Dämmerung, und die Aufgabenliste, nach Priorität gruppiert.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+<symbol id="mark" viewBox="-120.5 -120.5 241 241"><g fill="currentColor" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path transform="rotate(-6)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(45.43)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(96.86)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(148.29)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(199.71)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(251.14)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/><path transform="rotate(302.57)" d="M-45 -26C-56.6 -94 -18.8 -127.7 32.5 -113.4C-0.1 -104.9 -25.9 -65.2 -45 -26Z"/></g></symbol>
+</svg>
+<a class="skip" href="#today">Zum Inhalt springen</a>
+<header class="bar s-lake over-land">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="Mind OS, nach oben"><svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg><span>Mind OS</span></a>
+<nav class="links" aria-label="Auf dieser Seite">
+<a href="#today">Heute</a><a href="#assistant">Assistent</a><a href="#capture">Festhalten</a><a href="#tasks">Aufgaben</a><a href="#review">Fokus-Check</a><a href="#phone">Handy</a><a href="#privacy">Datenschutz</a><a href="#schemes">Farben</a>
+</nav>
+<details class="jump"><summary>Inhalt<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></summary>
+<nav aria-label="Abschnitte"><a href="#today">Heute</a><a href="#assistant">Assistent</a><a href="#capture">Festhalten</a><a href="#tasks">Aufgaben</a><a href="#review">Fokus-Check</a><a href="#phone">Handy</a><a href="#privacy">Datenschutz</a><a href="#schemes">Farben</a></nav>
+</details>
+<nav class="lang" aria-label="Sprache"><a href="index.html" hreflang="en" lang="en">EN</a><a href="de.html" hreflang="de" lang="de" aria-current="page">DE</a></nav>
+</div>
+</header>
+<div class="page">
+
+<!-- ======================================================== the top: the headline and two windows on the ground -->
+<section id="top" class="sec ground hero s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="hero-head">
+<p class="crumb"><span>Persönliche, KI-gestützte Notiz- und Aufgaben-App</span></p>
+<h1 class="display">Der Planer, den ich wollte.</h1>
+</div>
+<div class="hero-view">
+<div class="duo">
+<div class="plate win duo-a">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/today-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/de/today-2x.webp" srcset="assets/shots/lake/de/today-1x.webp 1200w, assets/shots/lake/de/today-2x.webp 2400w" sizes="(max-width: 1360px) 72vw, 1000px" width="2400" height="1500" alt="Mind OS, Heute: eine Aufgabe zum Anfangen, „Personalplanung Q1 schreiben“, ihr erster Schritt, Starten und Nicht jetzt; links die Seitenleiste." decoding="async" fetchpriority="high">
+</picture>
+</div>
+<div class="plate win duo-b">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/tasks-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/de/tasks-2x.webp" width="2400" height="1525" alt="Aufgaben, nach Priorität gruppiert: Zuerst erledigen, Einplanen, Delegieren und Loslassen, mit Projekten, Fristen und Schätzungen; rechts In Zahlen und Demnächst." decoding="async">
+</picture>
+</div>
+</div>
+</div>
+<div class="hero-text">
+<p class="lead">Ich wollte planen, ohne dass es Mühe macht: eine Aufgabe vor Augen, ein Assistent, der meine Arbeit kennt, und alles verschlüsselt auf meinen eigenen Geräten. Nichts, was ich gefunden habe, passte zu meiner Arbeitsweise und zu meiner eigenen Infrastruktur, also habe ich es selbst gebaut.</p>
+<div class="acts">
+<a class="outline" href="#today">So funktioniert es<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></a>
+<span class="meta">Privatprojekt<span class="dot" aria-hidden="true">·</span>Selbst gehostet<span class="dot" aria-hidden="true">·</span>Tom Flander</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Lake: Today -->
+<section class="sec on-land s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row today-row" id="today">
+<div class="c5">
+<p class="lbl">Heute</p>
+<h2 class="h2">Eine Aufgabe vorn, der Rest eingeklappt.</h2>
+<p class="p">„Heute“ öffnet mit der Aufgabe, mit der du anfängst, und ihrem ersten konkreten Schritt. Eine Aktion, Starten, und du arbeitest. Unter einer feinen Linie sagt eine ruhige Zeile, was sonst geplant ist und ob eine Frist deine Aufmerksamkeit braucht.</p>
+</div>
+<div class="c7">
+<div class="plate part" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/plan-phone.webp" width="780" height="1616">
+<img src="assets/shots/lake/de/plan-2x.webp" width="1360" height="833" alt="Der Tagesplan, an Ort und Stelle aufgeklappt: zwei weitere Aufgaben für heute, Fristen, die nicht im Tagesplan stehen, mit „Zu heute hinzufügen“, und frühere Pläne." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+<dl class="facts strip">
+<div class="fact"><dt>Deine Reihenfolge</dt><dd>Klapp den Plan an Ort und Stelle auf und zieh die Zeilen in die Reihenfolge, die du willst.</dd></div>
+<div class="fact"><dt>Echte Fristen</dt><dd>Eine Aufgabe, die für Dienstag geplant und am Freitag fällig ist, ist am Mittwoch nicht überfällig. Überfällig ist nur eine verstrichene Frist.</dd></div>
+<div class="fact"><dt>Heute erledigt</dt><dd>Erledigtes sammelt sich von selbst. Trag nach, was du getan hast, auch wenn es auf keiner Liste stand.</dd></div>
+<div class="fact"><dt>Nach einer Pause</dt><dd>Öffne die App nach zwei Wochen, und „Heute“ funktioniert sofort. Frühere Pläne warten eingeklappt, bis du sie brauchst.</dd></div>
+</dl>
+
+<div class="row notnow-row">
+<div class="c8 order-2">
+<div class="plate part" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/notnow-phone.webp" width="780" height="1262">
+<img src="assets/shots/lake/de/notnow-2x.webp" width="1568" height="612" alt="„Nicht jetzt“ unter Starten aufgeklappt: was im Weg ist, freiwillig; morgen, nächste Woche, ein Datum, jederzeit oder irgendwann; die Frist bleibt unverändert: Do, 17. Dez." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c4">
+<p class="lbl">Nicht jetzt</p>
+<h3 class="h3">Verschieben, und die Frist bleibt.</h3>
+<p class="p">„Nicht jetzt“ bietet morgen, nächste Woche, ein Datum, jederzeit oder irgendwann an. Die Frist bleibt, wo sie war. Bei einer wichtigen Aufgabe kannst du sagen, was im Weg ist. Einen Tag wählen kannst du auch ohne Antwort.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== ground: the assistant -->
+<section id="assistant" class="sec ground s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Assistent</p>
+<h2 class="h2">Ein Assistent, der deine Arbeit kennt.</h2>
+<p class="p">Er kennt deine Bereiche, Projekte, Aufgaben und Fristen. Er antwortet mit Karten, mit denen du gleich weitermachen kannst, und ändert nichts, dem du nicht zugestimmt hast.</p>
+</div>
+<div class="c6 below-head">
+<p class="p">Schreib einen groben Gedanken in „Festhalten“ und drück <kbd class="k">Strg Enter</kbd> statt <kbd class="k">Enter</kbd>. Der Assistent antwortet mit der Aufgabe: ein klarer Titel, ihr Platz, ein erster Schritt, der Aufwand. Ist eine Sache unklar, fragt er genau danach. Die Aufgabe gibt es erst, wenn du auf „Aufgabe erstellen“ klickst.</p>
+</div>
+</div>
+<div class="plate win as-window" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/assistant-phone.webp" width="864" height="1880">
+<img src="assets/shots/lake/de/assistant-2x.webp" sizes="(max-width: 1360px) 90vw, 1200px" width="2400" height="1733" alt="Der Assistent: der grobe Gedanke „laptops für die zwei neuen im jan“, aus „Festhalten“ und im Eingang gespeichert; die Antwort, ein Aufgabenentwurf „Laptops für die zwei Neuen im Januar bestellen“ in der Recruiting-Roadmap mit erstem Schritt, Aufwand und dem Grund, warum es wichtig ist, dazu Aufgabe erstellen, Bearbeiten und Verwerfen; dann eine Frage, „Wann fangen die beiden an?“, mit drei Antworten zur Auswahl. Links die früheren Unterhaltungen." loading="lazy" decoding="async">
+</picture>
+</div>
+
+<div class="row as-row">
+<div class="c7 order-2">
+<div class="plate chat" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/assist-first-phone.webp" width="864" height="1222">
+<img src="assets/shots/lake/de/assist-first-2x.webp" width="1634" height="988" alt="Auf die Frage „Was soll ich heute zuerst machen?“ antwortet der Assistent mit drei deiner Aufgaben, jede mit ihrem Grund: „Personalplanung Q1 schreiben“, fällig am Donnerstag, Mara und Jonas warten darauf; die Notizen für das heutige 1:1; eine Antwort an die Recruiterin, seit gestern überfällig. Danach ein Satz zum Sync-Bug, der morgen fällig ist." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Was zuerst</p>
+<h3 class="h3">Was zuerst dran ist, und warum.</h3>
+<p class="p">Frag, was du zuerst tun sollst. Er antwortet mit deinen eigenen Aufgaben und den Gründen, die zählen: eine Frist, wer wartet, wie lange es dauert.</p>
+</div>
+</div>
+
+<div class="row as-row">
+<div class="c5">
+<p class="lbl">Vorschläge</p>
+<h3 class="h3">Er schlägt vor. Du entscheidest.</h3>
+<p class="p">Widersprich in deinen eigenen Worten, und er denkt neu nach. Was er ändern würde, steht auf einer Karte, jede Zeile mit ihrem Grund. Übernimm alles, einen Teil oder nichts; Übernommenes lässt sich rückgängig machen.</p>
+</div>
+<div class="c7">
+<div class="plate chat" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/assist-changes-phone.webp" width="864" height="1664">
+<img src="assets/shots/lake/de/assist-changes-2x.webp" width="1634" height="1182" alt="Auf den Hinweis, dass Mara ihre Zahlen erst morgen schickt, schlägt der Assistent drei Änderungen auf einer Karte vor: „Personalplanung Q1 schreiben“ raus aus dem Tagesplan, auf Mittwoch; der Sync-Bug an erster Stelle in den Tagesplan; die Notizen für das 1:1 an zweiter Stelle. Dazu „3 Änderungen übernehmen“, Auswählen und „Diese nicht“; danach lässt sich alles rückgängig machen." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+
+<div class="row as-row">
+<div class="c7 order-2">
+<div class="plate chat" data-narrow="detail">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/assist-days-phone.webp" width="864" height="2096">
+<img src="assets/shots/lake/de/assist-days-2x.webp" width="1634" height="1508" alt="Auf die Frage, wie der Rest der Woche aussieht, mit Workshops am ganzen Donnerstag: die Tage von Dienstag bis Montag als Streifen, mit den Fristen und geplanten Aufgaben jedes Tages; Donnerstag markiert mit „Ganztags Workshops“, Mittwoch mit „Letzter Tag davor“. Darunter: Zwei Fristen fallen auf Donnerstag, und beide passen auf Mittwoch." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Antworten als Karten</p>
+<h3 class="h3">Frag nach Terminen, und du siehst deine Tage.</h3>
+<p class="p">Die Antwort zeigt die Tage mit deinen Fristen und Plänen. Auch andere Antworten sind Karten: der heutige Plan mit seinem Aufwand, ein Projekt auf einen Blick, deine Woche in Zahlen.</p>
+</div>
+</div>
+
+<dl class="facts strip as-facts">
+<div class="fact"><dt>Dateien</dt><dd>Gib ihm ein PDF, ein Office-Dokument oder ein Bild und frag danach. Der KI-Anbieter behält die Datei bis zu 30 Tage.</dd></div>
+<div class="fact"><dt>Was er sieht</dt><dd>Er ist aus, bis du ihn einschaltest. Dann wählst du, welche Bereiche er sehen darf.</dd></div>
+<div class="fact"><dt>Gespeichert</dt><dd>Unterhaltungen bleiben in deinem Tresor, verschlüsselt und synchronisiert, bis du sie löschst.</dd></div>
+<div class="fact"><dt>Kosten</dt><dd>Jede Unterhaltung zeigt das Modell, die Tokens und ungefähr, was sie gekostet hat.</dd></div>
+</dl>
+<p class="as-where">In der Desktop-App und in der Web-App am Computer.</p>
+</div>
+</section>
+
+<!-- ======================================================== paper: capture, the inbox, the notebook -->
+<section id="capture" class="sec paper s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row">
+<div class="c5">
+<p class="lbl">Festhalten</p>
+<h2 class="h2">Ein paar Worte, von jedem Bildschirm aus.</h2>
+<p class="p"><kbd class="k">Strg T</kbd> öffnet „Festhalten“ über jedem Bildschirm. Ein paar Worte genügen: kein Bereich, kein Datum, kein Projekt. Enter speichert in den Eingang, und du bist wieder, wo du warst. Esc schließt und behält den Entwurf. <kbd class="k">Strg Enter</kbd> speichert und gibt den Gedanken an den Assistenten.</p>
+<p class="p">Mit „Schon erledigt“ hältst du etwas fest, das du erledigt hast und das nie auf einer Liste stand.</p>
+<p class="p inbox">Später, im Eingang, wird jeder Gedanke zu einer Aufgabe, einer Notiz oder zu nichts.</p>
+<p class="acts-quiet" aria-label="Was aus einem Eintrag im Eingang werden kann"><span>Zur Aufgabe machen</span><span>Zur Notiz machen</span><span>Verwerfen</span></p>
+</div>
+<div class="c7">
+<div class="plate dlg capture" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/capture-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/de/capture-2x.webp" width="1280" height="536" alt="Der Dialog „Festhalten“: Gedanke oder Schon erledigt, die Worte „Mara fragen, wer nächstes Jahr das Bereitschaftsbudget verantwortet“, und Enter speichert in den Eingang." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+
+<div class="row notebook-row" id="notebook">
+<div class="c7 order-2">
+<div class="plate dlg notebook" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/lake/de/notebook-phone.webp" width="780" height="1688">
+<img src="assets/shots/lake/de/notebook-2x.webp" width="1266" height="1420" alt="Eine Notiz im Notizbuch, „Stellenplan Q1: Planungsnotizen“, mit einem To-do, das die Aufgabe „Personalplanung Q1 schreiben“ ist, einer Überschrift und einer Liste mit drei Szenarien." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Notizbuch</p>
+<h2 class="h2">Notizen, in denen eine Zeile zur Aufgabe wird.</h2>
+<p class="p">Du schreibst in Blöcken: Überschriften, Listen, Zitate, Trennlinien. Tipp [] am Anfang einer Zeile oder drück <kbd class="k">Strg Umschalt T</kbd>, und sie wird zum To-do.</p>
+<p class="p">Jedes To-do ist eine echte Aufgabe. Es steht in den Aufgaben mit seinem Projekt, und hakst du es an einer Stelle ab, ist es an beiden abgehakt.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Fjord: working on a task -->
+<section id="working" class="sec on-land s-fjord" data-scheme="fjord">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/fjord-tall.webp" width="860" height="1864">
+<img src="assets/land/fjord.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Fjord</p>
+<div class="wrap">
+<div class="row mid">
+<div class="c4">
+<p class="lbl">An einer Aufgabe arbeiten</p>
+<h2 class="h2">Start, und nur die Aufgabe bleibt.</h2>
+<p class="p">Seitenleiste und Plan treten zur Seite. Was bleibt: die Aufgabe, ihr erster Schritt, warum sie wichtig ist, und deine Notizen.</p>
+<p class="p">„Abschließen“, wenn sie erledigt ist, oder raus mit <kbd class="k">Esc</kbd>. „Heute“ hält sie bereit, damit du weitermachen kannst.</p>
+<p class="p">Ein Timer nur, wenn du einen willst. Wenn er abläuft, sagt er Bescheid, und sonst passiert nichts.</p>
+</div>
+<div class="c8">
+<div class="plate win" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/de/working-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/de/working-2x.webp" width="1568" height="1120" alt="An einer Aufgabe arbeiten: „Personalplanung Q1 schreiben“, ihr erster Schritt, warum sie wichtig ist, ihre Notizen, Abschließen, Verlassen und Timer stellen." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== paper: tasks, list and matrix -->
+<section id="tasks" class="sec paper s-fjord" data-scheme="fjord">
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Aufgaben</p>
+<h2 class="h2">Deine Aufgaben als Liste oder als Matrix.</h2>
+<p class="p">Alle offenen Aufgaben, nach Priorität gruppiert: Zuerst erledigen, Einplanen, Delegieren, Loslassen und die noch nicht eingeordneten. Zieh eine Aufgabe in eine andere Gruppe, oder wechsle zur Matrix und ordne sie dort ein.</p>
+</div>
+<div class="c6 below-head">
+<p class="p">Einordnen ändert Wichtigkeit und Dringlichkeit, sonst nichts. Delegieren verschickt nichts. Loslassen löscht nichts.</p>
+<p class="p">Die Reihenfolge kommt aus festen Regeln, nicht aus einem Modell: wie nah eine Frist ist, wo die Aufgabe in der Matrix steht, ob jemand wartet.</p>
+<div class="seg" role="group" aria-label="Aufgaben zeigen als" hidden><button type="button" data-view="list" aria-pressed="true">Liste</button><button type="button" data-view="matrix" aria-pressed="false">Matrix</button></div>
+</div>
+</div>
+<div class="tv">
+<div class="plate win list" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/de/tasks-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/de/tasks-2x.webp" width="2400" height="1525" alt="Aufgaben, nach Priorität gruppiert: Zuerst erledigen, Einplanen, Delegieren und Loslassen, mit Projekten, Fristen und Schätzungen; rechts In Zahlen und Demnächst." loading="lazy" decoding="async">
+</picture>
+</div>
+<div class="plate win matrix" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/fjord/de/matrix-phone.webp" width="780" height="1688">
+<img src="assets/shots/fjord/de/matrix-2x.webp" width="2400" height="1525" alt="Aufgaben als Matrix: Zuerst erledigen, Einplanen, Delegieren und Loslassen, darüber ein Streifen mit den noch nicht eingeordneten Aufgaben." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Dusk: the Focus Review -->
+<section id="review" class="sec on-land s-dusk" data-scheme="dusk">
+<div class="pic right" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/dusk-tall.webp" width="860" height="1864">
+<img src="assets/land/dusk.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Dämmerung</p>
+<div class="wrap">
+<div class="row mid">
+<div class="c8 order-2">
+<div class="plate win" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dusk/de/review-phone.webp" width="780" height="1688">
+<img src="assets/shots/dusk/de/review-2x.webp" width="1568" height="1120" alt="Eine Karte im Fokus-Check: Will ich das machen? „Personalplanung Q1 schreiben“. Nein ist gewählt, darunter: was im Weg ist, zu groß, unklar, langweilig oder wartet auf jemanden." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c4">
+<p class="lbl">Fokus-Check</p>
+<h2 class="h2">Will ich das machen?</h2>
+<p class="p">Wann du willst, ein Bereich nach dem anderen: höchstens sieben Aufgaben, je eine Frage. Nein, Unsicher oder Ja, per Klick oder mit den Pfeiltasten.</p>
+<p class="p">Nach Nein noch eine: Was steht im Weg? Zu groß, unklar, langweilig, oder du wartest auf jemanden. Am Ende höchstens ein hilfreicher Schritt, etwa fünf Minuten für die Aufgabe, die du langweilig fandest.</p>
+<p class="p quiet-p">Wichtigkeit, Termine und deine Reihenfolge bleiben, wie sie sind. Keine Punkte, keine Serien, keine nächste Runde.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== ground: areas, projects, the context -->
+<section id="areas" class="sec ground s-dusk" data-scheme="dusk">
+<div class="wrap">
+<div class="row">
+<div class="c5">
+<p class="lbl">Bereiche und Projekte</p>
+<h2 class="h2">Eine Farbe für jeden Teil deines Lebens.</h2>
+<p class="p">Ein Bereich ist ein dauerhafter Teil deines Lebens, etwa Teamleitung oder Familie. Jeder hat seine eigene sanfte Farbe, als kleinen Punkt überall, wo er genannt wird.</p>
+<p class="p">Ein Projekt gehört zu genau einem Bereich, mit dem Ergebnis, das du willst, und einem Fälligkeitsdatum.</p>
+<ul class="palette" aria-label="Die acht Farben der Bereiche">
+<li><span class="adot" style="background: var(--area-sage)"></span><span>Salbei</span></li>
+<li><span class="adot" style="background: var(--area-sky)"></span><span>Himmel</span></li>
+<li><span class="adot" style="background: var(--area-lavender)"></span><span>Lavendel</span></li>
+<li><span class="adot" style="background: var(--area-rose)"></span><span>Rosé</span></li>
+<li><span class="adot" style="background: var(--area-apricot)"></span><span>Aprikose</span></li>
+<li><span class="adot" style="background: var(--area-butter)"></span><span>Butter</span></li>
+<li><span class="adot" style="background: var(--area-mint)"></span><span>Minze</span></li>
+<li><span class="adot" style="background: var(--area-stone)"></span><span>Stein</span></li>
+</ul>
+</div>
+<div class="c7">
+<div class="plate win" data-narrow="fade">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dusk/de/projects-phone.webp" width="780" height="1688">
+<img src="assets/shots/dusk/de/projects-2x.webp" width="1360" height="989" alt="Projekte, aktiv, nach Bereichen: jedes mit dem Ergebnis, um das es geht, seinem Fortschritt und seinem Fälligkeitsdatum." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</div>
+<div class="row ctx-row">
+<div class="c5">
+<p class="lbl">Arbeit, Privat oder Beides</p>
+<h3 class="h3">Ein Schalter für die ganze App.</h3>
+<p class="p">Oben auf jeder Seite. Wähl abends Privat, und die Arbeit bleibt aus dem Blick, auf „Heute“ und in deinen Listen. Eingang, Notizbuch und Suche zeigen immer beides.</p>
+</div>
+<div class="c7 center">
+<div class="plate dlg menu context" data-narrow="detail">
+<img src="assets/shots/dusk/de/context-2x.webp" width="474" height="440" alt="Das Menü unter Arbeit: Arbeit, nur Arbeitsbereiche; Privat, nur private Bereiche; Beides, alles." loading="lazy" decoding="async">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Dune: the phone -->
+<section id="phone" class="sec on-land s-dune" data-scheme="dune">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/dune-tall.webp" width="860" height="1864">
+<img src="assets/land/dune.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Düne</p>
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Auf dem Handy</p>
+<h2 class="h2">Die App im Browser deines Handys.</h2>
+</div>
+<div class="c6 below-head">
+<p class="p">Leg Mind OS auf den Home-Bildschirm, und es öffnet sich wie eine App. Es startet und läuft auch offline. Änderungen warten auf dem Handy und gehen an deinen Server, sobald es eine Verbindung gibt.</p>
+<p class="p">„Menü“ öffnet jede Seite. „Festhalten“ liegt unter deinem Daumen.</p>
+</div>
+</div>
+<div class="phones">
+<div class="plate phone"><img src="assets/shots/dune/de/today-phone.webp" width="780" height="1688" alt="Heute auf dem Handy: die Aufgabe, ihr erster Schritt, Starten und Nicht jetzt, und der runde Knopf zum Festhalten." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/dune/de/tasks-phone.webp" width="780" height="1688" alt="Aufgaben auf dem Handy, nach Priorität gruppiert, unten Neue Aufgabe." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/dune/de/menu-phone.webp" width="780" height="1688" alt="Das Menü auf dem Handy über der Landschaft: alle Seiten, die angehefteten Projekte, Einstellungen, Hilfe und Sperren, dazu „gerade eben synchronisiert“." loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== paper: search and keys -->
+<section id="keys" class="sec paper s-dune" data-scheme="dune">
+<div class="wrap">
+<div class="row">
+<div class="c7">
+<div class="plate dlg" data-narrow="phone">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/shots/dune/de/search-phone.webp" width="780" height="1688">
+<img src="assets/shots/dune/de/search-2x.webp" width="1360" height="1104" alt="Alles durchsuchen nach „q1“: Aufgaben, ein Projekt, Notizen und ein Eintrag im Eingang, jeweils mit ihrem Ort; Strg Enter erledigt eine Aufgabe, mit Rückgängig." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+<div class="c5">
+<p class="lbl">Suche und Tasten</p>
+<h2 class="h2">Eine Suche, und Tasten für das, was du oft tust.</h2>
+<p class="p">Eine Suche über Aufgaben, Projekte, Bereiche, Notizen, den Eingang und das, was du erledigt hast. Sie verzeiht: „pqs“ findet „Personalplanung Q1 schreiben“. <kbd class="k">Strg Enter</kbd> hakt eine Aufgabe direkt in den Ergebnissen ab, mit Rückgängig.</p>
+<p class="p">Eine Seitenleiste, auch auf „Heute“. Klapp sie zu einer schmalen Leiste mit Symbolen ein; lässt du den Zeiger darauf ruhen, öffnet sie sich über der Seite.</p>
+</div>
+</div>
+<dl class="facts keys" aria-label="Tastenkürzel">
+<div class="fact"><dt><kbd class="k">Strg T</kbd></dt><dd>Einen Gedanken festhalten</dd></div>
+<div class="fact"><dt><kbd class="k">Strg N</kbd></dt><dd>Eine neue Aufgabe, oder was die Seite sonst neu erstellt</dd></div>
+<div class="fact"><dt><kbd class="k">Strg F</kbd></dt><dd>Alles durchsuchen</dd></div>
+<div class="fact"><dt><kbd class="k">Strg M</kbd></dt><dd>Die Seitenleiste auf ihre Symbole einklappen oder wieder öffnen</dd></div>
+<div class="fact"><dt><kbd class="k">Esc</kbd></dt><dd>Eine Aufgabe verlassen; auf „Heute“ wartet sie als „Weitermachen“</dd></div>
+<div class="fact"><dt><kbd class="k">←</kbd> <kbd class="k">↓</kbd> <kbd class="k">→</kbd></dt><dd>Nein, Unsicher und Ja im Fokus-Check</dd></div>
+<div class="fact"><dt><kbd class="k">Strg Umschalt T</kbd></dt><dd>Zeilen in einem Dokument werden zu To-dos</dd></div>
+<div class="fact"><dt><kbd class="k">Strg J</kbd></dt><dd>Den Assistenten öffnen</dd></div>
+</dl>
+</div>
+</section>
+
+<!-- ======================================================== Night: privacy -->
+<section id="privacy" class="sec on-land s-night" data-scheme="night">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/night-tall.webp" width="860" height="1864">
+<img src="assets/land/night.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<p class="plate-name">Nacht</p>
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Privat von Grund auf</p>
+<h2 class="h2">Vollständig verschlüsselt, auf deinem Gerät.</h2>
+</div>
+<div class="c6 below-head">
+<p class="p">Alles, was du schreibst, wird auf deinem Gerät versiegelt, bevor es gespeichert oder verschickt wird. Unterwegs sind nur verschlossene Kisten. Dein Server bewahrt sie ohne Schlüssel auf: Nicht einmal dein eigener Server kann sie lesen.</p>
+</div>
+</div>
+
+<figure class="seal" aria-label="Deine Geräte haben deinen Schlüssel und können lesen, was du schreibst. Unterwegs sind nur verschlossene Kisten, in beide Richtungen, beim Synchronisieren. Dein Server bewahrt die verschlossenen Kisten auf; er hat keinen Schlüssel und kann sie nicht lesen. Weiter geht nichts.">
+<div class="place">
+<span class="token"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.25" cy="12" r="3.75"/><path d="M11 12h9.75M17.5 12v3.25M20.75 12v2.5"/></svg>dein Schlüssel</span>
+<span class="art" aria-hidden="true">
+<svg class="pic-line" width="96" height="66" viewBox="0 0 64 44" overflow="visible"><rect x="7" y="1" width="50" height="34" rx="3.5"/><path d="M0.75 39.25h62.5v1a3 3 0 0 1-3 3H3.75a3 3 0 0 1-3-3z"/></svg>
+<svg class="pic-line" width="39" height="69" viewBox="0 0 26 46" overflow="visible"><rect x="0.75" y="0.75" width="25" height="45" rx="5"/><path d="M10.25 40h6"/></svg>
+</span>
+<span class="name">Deine Geräte</span>
+<span class="line">Computer und Handy</span>
+<span class="chip"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>können es lesen</span>
+</div>
+<div class="hop" aria-hidden="true">
+<span class="over">nur verschlossene Kisten unterwegs</span>
+<span class="wire a"></span>
+<span class="wire b"></span>
+<svg class="box pic-line" width="45" height="36" viewBox="0 0 30 24" overflow="visible"><rect x="0.75" y="0.75" width="28.5" height="22.5" rx="3"/><path d="M0.75 7.2H29.25"/><path class="shackle" d="M12.4 13.44v-1.2a2.6 2.6 0 0 1 5.2 0v1.2"/><rect class="lock" x="10.6" y="13.44" width="8.8" height="7.2" rx="1.6"/></svg>
+<span class="under">in beide Richtungen, beim Synchronisieren</span>
+</div>
+<div class="place">
+<span class="token off"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><mask id="key-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="white" stroke="none"/><path d="M5 19.5L19.5 4.5" stroke="black" stroke-width="4.5"/></mask><g mask="url(#key-cut)"><circle cx="7.25" cy="12" r="3.75"/><path d="M11 12h9.75M17.5 12v3.25M20.75 12v2.5"/></g><path d="M5 19.5L19.5 4.5"/></svg>kein Schlüssel</span>
+<span class="art" aria-hidden="true">
+<svg class="pic-line" width="87" height="77" viewBox="0 0 58 51.33" overflow="visible"><rect x="0.75" y="0.75" width="57" height="14" rx="3"/><path d="M8 7.75h14"/><circle class="light" cx="48" cy="7.75" r="1.5"/><rect x="0.75" y="18.75" width="57" height="14" rx="3"/><path d="M8 25.75h14"/><circle class="light" cx="48" cy="25.75" r="1.5"/><rect x="0.75" y="36.75" width="57" height="14" rx="3"/><path d="M8 43.75h14"/><circle class="light" cx="48" cy="43.75" r="1.5"/></svg>
+<span class="pile">
+<svg class="pic-line" width="36" height="27" viewBox="0 0 24 18" overflow="visible"><rect x="0.75" y="0.75" width="22.5" height="16.5" rx="3"/><path d="M0.75 5.4H23.25"/><path class="shackle" d="M9.4 10.08v-1.2a2.6 2.6 0 0 1 5.2 0v1.2"/><rect class="lock" x="7.6" y="10.08" width="8.8" height="5.4" rx="1.6"/></svg>
+<span></span>
+<svg class="pic-line" width="36" height="27" viewBox="0 0 24 18" overflow="visible"><rect x="0.75" y="0.75" width="22.5" height="16.5" rx="3"/><path d="M0.75 5.4H23.25"/><path class="shackle" d="M9.4 10.08v-1.2a2.6 2.6 0 0 1 5.2 0v1.2"/><rect class="lock" x="7.6" y="10.08" width="8.8" height="5.4" rx="1.6"/></svg>
+<svg class="pic-line" width="36" height="27" viewBox="0 0 24 18" overflow="visible"><rect x="0.75" y="0.75" width="22.5" height="16.5" rx="3"/><path d="M0.75 5.4H23.25"/><path class="shackle" d="M9.4 10.08v-1.2a2.6 2.6 0 0 1 5.2 0v1.2"/><rect class="lock" x="7.6" y="10.08" width="8.8" height="5.4" rx="1.6"/></svg>
+</span>
+</span>
+<span class="name">Dein Server</span>
+<span class="line">bewahrt die Kisten auf</span>
+<span class="chip off"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path d="M4.5 4.5l15 15"/></svg>kann es nicht lesen</span>
+</div>
+<div class="end" aria-hidden="true"><span class="dots"></span><span class="bar"></span></div>
+<div class="place dim">
+<span class="name">Weiter geht nichts</span>
+</div>
+</figure>
+
+<dl class="facts strip three">
+<div class="fact"><dt>Nur dein Passwort</dt><dd>Dein Master-Passwort öffnet es, oder der Wiederherstellungsschlüssel, den du auf Papier aufbewahrst.</dd></div>
+<div class="fact"><dt>Kein Weg drumherum</dt><dd>Verlierst du beides, kann es niemand mehr öffnen: nicht dein Server und nicht der Entwickler von Mind OS.</dd></div>
+<div class="fact"><dt>Die eine Ausnahme</dt><dd>Was du dem Assistenten schickst und was er liest, um dir zu antworten, bleibt nicht versiegelt: Der KI-Anbieter, den du verbunden hast, liest es. Du wählst, welche Bereiche er sehen darf.</dd></div>
+</dl>
+<p class="p quiet-p seal-note">Die Synchronisierung ist freiwillig: Ohne Server bleibt alles auf einem Gerät. Gegen einen Computer, der selbst kompromittiert ist, oder eine App, die entsperrt liegen bleibt, hilft keine Verschlüsselung.</p>
+</div>
+</section>
+
+<!-- ======================================================== ground: the colour schemes -->
+<section id="schemes" class="sec ground s-lake" data-scheme="lake">
+<div class="wrap">
+<div class="row">
+<div class="c6">
+<p class="lbl">Farbschemata</p>
+<h2 class="h2">Fünf Landschaften. Such dir eine aus.</h2>
+</div>
+<div class="c6 below-head">
+<p class="p">Auf dem Weg nach unten bist du an allen fünf vorbeigekommen. Ein Schema ändert die Farben und das Bild, sonst nichts: dieselben Worte, dieselben Stellen.<span class="js-only"> Wähl hier eines, und die ganze Seite folgt.</span></p>
+</div>
+</div>
+<div class="switcher" role="group" aria-label="Farbschema dieser Seite" hidden>
+<button type="button" class="sw" data-choose="lake" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/lake-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">See</span><span class="sw-note">Ein See in der Dämmerung. Die Voreinstellung.</span></button>
+<button type="button" class="sw" data-choose="fjord" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/fjord-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Fjord</span><span class="sw-note">Ein stiller Fjord unter blassem Himmel.</span></button>
+<button type="button" class="sw" data-choose="dusk" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/dusk-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dämmerung</span><span class="sw-note">Abend, nach Sonnenuntergang.</span></button>
+<button type="button" class="sw" data-choose="dune" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/dune-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Düne</span><span class="sw-note">Frühes Licht über den Dünen.</span></button>
+<button type="button" class="sw" data-choose="night" aria-pressed="false"><span class="thumb"><img data-fixed src="assets/land/night-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Nacht</span><span class="sw-note">Ein See bei Nacht. Das dunkle Schema.</span></button>
+</div>
+<ul class="schemes-static" aria-label="Die fünf Farbschemata">
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/lake-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">See</span><span class="sw-note">Ein See in der Dämmerung. Die Voreinstellung.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/fjord-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Fjord</span><span class="sw-note">Ein stiller Fjord unter blassem Himmel.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/dusk-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Dämmerung</span><span class="sw-note">Abend, nach Sonnenuntergang.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/dune-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Düne</span><span class="sw-note">Frühes Licht über den Dünen.</span></li>
+<li class="sw"><span class="thumb"><img data-fixed src="assets/land/night-thumb.webp" width="240" height="150" alt="" loading="lazy" decoding="async"></span><span class="sw-name">Nacht</span><span class="sw-note">Ein See bei Nacht. Das dunkle Schema.</span></li>
+</ul>
+<p class="reset-line" hidden><button type="button" class="reset" aria-pressed="true">Ein Schema je Abschnitt, wie beim Scrollen</button><span>In der App: Einstellungen, Darstellung, auf jedem Gerät einzeln gewählt.</span></p>
+<div class="stage">
+<div class="win-a plate win">
+<img src="assets/shots/lake/de/today-2x.webp" srcset="assets/shots/lake/de/today-1x.webp 1200w, assets/shots/lake/de/today-2x.webp 2400w" sizes="(max-width: 1360px) 80vw, 984px" width="2400" height="1500" alt="Heute im gewählten Farbschema." loading="lazy" decoding="async">
+</div>
+<div class="win-b plate win">
+<img src="assets/shots/lake/de/tasks-2x.webp" width="2400" height="1525" alt="Aufgaben im gewählten Farbschema." loading="lazy" decoding="async">
+</div>
+</div>
+<div class="stage-phones">
+<div class="plate phone"><img src="assets/shots/lake/de/today-phone.webp" width="780" height="1688" alt="Heute auf dem Handy, im gewählten Farbschema." loading="lazy" decoding="async"></div>
+<div class="plate phone"><img src="assets/shots/lake/de/tasks-phone.webp" width="780" height="1688" alt="Aufgaben auf dem Handy, im gewählten Farbschema." loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+
+<!-- ======================================================== Lake: the end -->
+<section id="end" class="sec on-land s-lake" data-scheme="lake">
+<div class="pic" aria-hidden="true">
+<picture>
+<source media="(max-width: 700px)" srcset="assets/land/lake-tall.webp" width="860" height="1864">
+<img src="assets/land/lake.webp" width="2400" height="1500" alt="" loading="lazy" decoding="async">
+</picture>
+</div>
+<div class="wrap">
+<div class="get">
+<h2 class="display get-h">Ein Privatprojekt.</h2>
+<p class="lead">Ich habe Mind OS für mich selbst gebaut; es läuft auf meinen eigenen Computern und meinem eigenen Server. Es steht keine Firma dahinter, und es gibt keinen eigenen Cloud-Dienst. Mind OS gibt es auf Deutsch und Englisch, für Linux und Windows und als Web-App im Browser des Handys. Es ist nicht öffentlich erhältlich.</p>
+</div>
+<footer class="foot">
+<a class="brand small" href="#top" aria-label="Mind OS, zurück nach oben"><svg width="26" height="26" aria-hidden="true"><use href="#mark"/></svg><span>Mind OS</span></a>
+<p>Eine persönliche, KI-gestützte Notiz- und Aufgaben-App.</p>
+<div class="foot-end">
+<p>Die gezeigten Personen und Aufgaben sind Beispielinhalte.</p>
+<p>Keine Tracker und keine fremden Dienste: Diese Seite lädt alles, auch ihre Schriften, von dieser Website.</p>
+<p>Texte und Bilder: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: <a href="https://github.com/flndr/mind-os-landing/blob/main/LICENSE">MIT</a>.</p>
+</div>
+</footer>
+</div>
+</section>
+
+</div>
+</body>
+</html>
